@@ -17,3 +17,12 @@ resource("kmarkus_rFSM").stage{
     bindingsShare.install Dir["*"] #e.g. copy all files
 }
 ```
+
+
+### Generate bottles
+
+- Default options for formula
+- `brew install --build-bottle $FORMULA`
+- `brew bottle $FORMULA`
+- Copy the DSL to the bottle block of the formula
+- Custom URL: use the `root_url "http://example.com"` option. The URL is composed as: `#{root_url}/#{name}-#{version}.#{tag}.bottle.#{revision}.tar.gz`
